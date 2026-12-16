@@ -1,0 +1,362 @@
+{
+ "ROOT": "/Users/jehad/Desktop/expermients/archive/agent_transfer",
+ "PROJECT": "/Users/jehad/Desktop/expermients/archive",
+ "PT_DIR": "/Users/jehad/Desktop/expermients/archive/previous_study",
+ "OUTPUTS": "/Users/jehad/Desktop/expermients/archive/agent_transfer/outputs",
+ "MODEL": "gemma-4-31b-it",
+ "MAX_TOKENS": 8000,
+ "MAX_RETRIES": 6,
+ "TIMEOUT_S": 300.0,
+ "PARALLEL_RUNS": 10,
+ "PROMPT_VERSION": "v1",
+ "RPM": 30,
+ "TPM": 16000,
+ "RPD": 14400,
+ "USE_FORMAT": {
+  "A1": true,
+  "A2": true,
+  "B": true
+ },
+ "PRICE_IN": 0.0,
+ "PRICE_OUT": 0.0,
+ "COST_LIMIT": 150.0,
+ "MAX_INVALID_SHARE": 0.02,
+ "A_ARMS": [
+  "none",
+  "model",
+  "errors",
+  "both",
+  "control"
+ ],
+ "B_ARMS": [
+  "none",
+  "model",
+  "model_advice",
+  "control"
+ ],
+ "A_REPEATS": [
+  0,
+  1,
+  2,
+  3,
+  4
+ ],
+ "B_REPEATS": [
+  0,
+  1,
+  2
+ ],
+ "PILOT_A_REPEATS": [
+  0,
+  1
+ ],
+ "PILOT_B_REPEATS": [
+  0
+ ],
+ "SMALL_A_REPEATS": [
+  0
+ ],
+ "SMALL_B_REPEATS": [
+  0
+ ],
+ "SMALL_B_PER_MECHANISM": 1,
+ "B_ROUNDS": 6,
+ "B_MAX_TERMS": 8,
+ "POSITION_WORLD": "v3p05",
+ "POSITION_ARM": "none",
+ "POSITION_REPEATS": [
+  100,
+  101,
+  102,
+  103,
+  104,
+  105,
+  106,
+  107,
+  108,
+  109,
+  110,
+  111,
+  112,
+  113,
+  114,
+  115,
+  116,
+  117,
+  118,
+  119,
+  120,
+  121,
+  122,
+  123,
+  124,
+  125,
+  126,
+  127,
+  128,
+  129,
+  130,
+  131,
+  132,
+  133,
+  134,
+  135,
+  136,
+  137,
+  138,
+  139,
+  140,
+  141,
+  142,
+  143,
+  144,
+  145,
+  146,
+  147,
+  148,
+  149,
+  150,
+  151,
+  152,
+  153,
+  154,
+  155,
+  156,
+  157,
+  158,
+  159,
+  160,
+  161,
+  162,
+  163,
+  164,
+  165,
+  166,
+  167,
+  168,
+  169,
+  170,
+  171,
+  172,
+  173,
+  174,
+  175,
+  176,
+  177,
+  178,
+  179,
+  180,
+  181,
+  182,
+  183,
+  184,
+  185,
+  186,
+  187,
+  188,
+  189,
+  190,
+  191,
+  192,
+  193,
+  194,
+  195,
+  196,
+  197,
+  198,
+  199
+ ],
+ "A_GROUPS": {
+  "x1-source": [
+   "lag_x1",
+   "peer_x1"
+  ],
+  "x3-source": [
+   "lag_x3",
+   "peer_x3",
+   "market_x3",
+   "market_x1"
+  ],
+  "own-outcome": [
+   "ar_guide",
+   "ar_anchor"
+  ]
+ },
+ "B_GROUPS": {
+  "guide": [
+   "ar_guide",
+   "lag_x3",
+   "peer_x3",
+   "market_x3"
+  ],
+  "anchor-interaction": [
+   "ar_anchor",
+   "market_x1"
+  ],
+  "anchor-overlap": [
+   "lag_x1",
+   "peer_x1"
+  ]
+ },
+ "GC_TARGET": 0.95,
+ "STALL_BELOW": 0.9,
+ "PLANNED_CALLS": {
+  "A1": 925,
+  "B": 2304,
+  "A2": 925,
+  "position_check": 100
+ },
+ "BOOTSTRAP_SEED": 20261208,
+ "N_BOOTSTRAP": 10000,
+ "A_CONTRASTS": [
+  [
+   "model",
+   "none"
+  ],
+  [
+   "errors",
+   "none"
+  ],
+  [
+   "both",
+   "none"
+  ],
+  [
+   "both",
+   "errors"
+  ],
+  [
+   "control",
+   "none"
+  ]
+ ],
+ "B_CONTRASTS": [
+  [
+   "model",
+   "none"
+  ],
+  [
+   "model_advice",
+   "model"
+  ],
+  [
+   "control",
+   "none"
+  ]
+ ],
+ "ARM_COLOURS": {
+  "none": "#7f8c8d",
+  "control": "#bdc3c7",
+  "model": "#2980b9",
+  "errors": "#27ae60",
+  "both": "#8e44ad",
+  "model_advice": "#c0392b"
+ },
+ "FIG_DPI": 180,
+ "TRANSCRIPT_WORLD": "v3p06",
+ "TRANSCRIPT_REPEAT": 0,
+ "TRANSCRIPT_A1_ARMS": [
+  "none",
+  "model",
+  "errors",
+  "both"
+ ],
+ "TRANSCRIPT_B_ARMS": [
+  "model",
+  "model_advice"
+ ],
+ "E2E_POLICIES": {
+  "isolation": [
+   "none",
+   "none"
+  ],
+  "delayed": [
+   "none",
+   "model"
+  ],
+  "selective": [
+   "errors",
+   "model"
+  ],
+  "full": [
+   "both",
+   "model"
+  ]
+ },
+ "E2E_SEED": 9100,
+ "E2E_PER_MECHANISM": 8,
+ "E2E_NULL": 8,
+ "E2E_REPEATS": [
+  0
+ ],
+ "E2E_BELOW": 0.01,
+ "E2E_PILOT_REPEATS": [
+  0
+ ],
+ "E2E_SMALL_REPEATS": [
+  0
+ ],
+ "E2E_CONTRASTS": [
+  [
+   "delayed",
+   "isolation"
+  ],
+  [
+   "selective",
+   "delayed"
+  ],
+  [
+   "selective",
+   "full"
+  ]
+ ],
+ "E2E_COLOURS": {
+  "isolation": "#8c8c8c",
+  "delayed": "#f47230",
+  "selective": "#257de0",
+  "full": "#00b894"
+ },
+ "E2E_INFO_POLICIES": {
+  "info_only": [
+   "none",
+   "model_info"
+  ]
+ },
+ "INFO_B_CONTRASTS": [
+  [
+   "model_info",
+   "none"
+  ],
+  [
+   "model",
+   "model_info"
+  ]
+ ],
+ "INFO_E2E_CONTRASTS": [
+  [
+   "info_only",
+   "isolation"
+  ],
+  [
+   "delayed",
+   "info_only"
+  ]
+ ],
+ "git_commit": "7361dac51748d8996671a7f9d1d9f052ee6e2fa8",
+ "git_dirty": false,
+ "sdk_version": "2.33.0",
+ "launches": [
+  {
+   "timestamp_utc": "2026-12-12T09:25:55.474433+00:00",
+   "experiment": "B",
+   "scope": "pilot",
+   "git_commit": "7361dac51748d8996671a7f9d1d9f052ee6e2fa8"
+  },
+  {
+   "timestamp_utc": "2026-12-12T09:51:29.816407+00:00",
+   "experiment": "B",
+   "scope": "pilot",
+   "git_commit": "7361dac51748d8996671a7f9d1d9f052ee6e2fa8"
+  }
+ ]
+}

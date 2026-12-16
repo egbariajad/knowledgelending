@@ -1,0 +1,290 @@
+{
+ "ROOT": "/Users/jehad/Desktop/expermients/agent_transfer",
+ "PROJECT": "/Users/jehad/Desktop/expermients",
+ "PT_DIR": "/Users/jehad/Desktop/expermients/theory_and_panel_transfer",
+ "OUTPUTS": "/Users/jehad/Desktop/expermients/agent_transfer/outputs",
+ "MODEL": "gemma-4-31b-it",
+ "MAX_TOKENS": 8000,
+ "MAX_RETRIES": 6,
+ "TIMEOUT_S": 300.0,
+ "PARALLEL_RUNS": 4,
+ "PROMPT_VERSION": "v1",
+ "RPM": 30,
+ "TPM": 16000,
+ "RPD": 14400,
+ "USE_FORMAT": {
+  "A1": true,
+  "A2": true,
+  "B": true
+ },
+ "PRICE_IN": 0.0,
+ "PRICE_OUT": 0.0,
+ "COST_LIMIT": 150.0,
+ "MAX_INVALID_SHARE": 0.02,
+ "A_ARMS": [
+  "none",
+  "model",
+  "errors",
+  "both",
+  "control"
+ ],
+ "B_ARMS": [
+  "none",
+  "model",
+  "model_advice",
+  "control"
+ ],
+ "A_REPEATS": [
+  0,
+  1,
+  2,
+  3,
+  4
+ ],
+ "B_REPEATS": [
+  0,
+  1,
+  2
+ ],
+ "PILOT_A_REPEATS": [
+  0,
+  1
+ ],
+ "PILOT_B_REPEATS": [
+  0
+ ],
+ "B_ROUNDS": 6,
+ "B_MAX_TERMS": 8,
+ "POSITION_WORLD": "v3p05",
+ "POSITION_ARM": "none",
+ "POSITION_REPEATS": [
+  100,
+  101,
+  102,
+  103,
+  104,
+  105,
+  106,
+  107,
+  108,
+  109,
+  110,
+  111,
+  112,
+  113,
+  114,
+  115,
+  116,
+  117,
+  118,
+  119,
+  120,
+  121,
+  122,
+  123,
+  124,
+  125,
+  126,
+  127,
+  128,
+  129,
+  130,
+  131,
+  132,
+  133,
+  134,
+  135,
+  136,
+  137,
+  138,
+  139,
+  140,
+  141,
+  142,
+  143,
+  144,
+  145,
+  146,
+  147,
+  148,
+  149,
+  150,
+  151,
+  152,
+  153,
+  154,
+  155,
+  156,
+  157,
+  158,
+  159,
+  160,
+  161,
+  162,
+  163,
+  164,
+  165,
+  166,
+  167,
+  168,
+  169,
+  170,
+  171,
+  172,
+  173,
+  174,
+  175,
+  176,
+  177,
+  178,
+  179,
+  180,
+  181,
+  182,
+  183,
+  184,
+  185,
+  186,
+  187,
+  188,
+  189,
+  190,
+  191,
+  192,
+  193,
+  194,
+  195,
+  196,
+  197,
+  198,
+  199
+ ],
+ "A_GROUPS": {
+  "x1-source": [
+   "lag_x1",
+   "peer_x1"
+  ],
+  "x3-source": [
+   "lag_x3",
+   "peer_x3",
+   "market_x3",
+   "market_x1"
+  ],
+  "own-outcome": [
+   "ar_guide",
+   "ar_anchor"
+  ]
+ },
+ "B_GROUPS": {
+  "guide": [
+   "ar_guide",
+   "lag_x3",
+   "peer_x3",
+   "market_x3"
+  ],
+  "anchor-interaction": [
+   "ar_anchor",
+   "market_x1"
+  ],
+  "anchor-overlap": [
+   "lag_x1",
+   "peer_x1"
+  ]
+ },
+ "GC_TARGET": 0.95,
+ "STALL_BELOW": 0.9,
+ "PLANNED_CALLS": {
+  "A1": 925,
+  "B": 2304,
+  "A2": 925,
+  "position_check": 100
+ },
+ "BOOTSTRAP_SEED": 20261208,
+ "N_BOOTSTRAP": 10000,
+ "A_CONTRASTS": [
+  [
+   "model",
+   "none"
+  ],
+  [
+   "errors",
+   "none"
+  ],
+  [
+   "both",
+   "none"
+  ],
+  [
+   "both",
+   "errors"
+  ],
+  [
+   "control",
+   "none"
+  ]
+ ],
+ "B_CONTRASTS": [
+  [
+   "model",
+   "none"
+  ],
+  [
+   "model_advice",
+   "model"
+  ],
+  [
+   "control",
+   "none"
+  ]
+ ],
+ "ARM_COLOURS": {
+  "none": "#7f8c8d",
+  "control": "#bdc3c7",
+  "model": "#2980b9",
+  "errors": "#27ae60",
+  "both": "#8e44ad",
+  "model_advice": "#c0392b"
+ },
+ "FIG_DPI": 180,
+ "TRANSCRIPT_WORLD": "v3p06",
+ "TRANSCRIPT_REPEAT": 0,
+ "TRANSCRIPT_A1_ARMS": [
+  "none",
+  "model",
+  "errors",
+  "both"
+ ],
+ "TRANSCRIPT_B_ARMS": [
+  "model",
+  "model_advice"
+ ],
+ "git_commit": "12ac50a3f7972159cab26bff10ca428e4b035f0b",
+ "git_dirty": true,
+ "sdk_version": "2.33.0",
+ "launches": [
+  {
+   "timestamp_utc": "2026-12-08T17:44:43.015665+00:00",
+   "experiment": "A1",
+   "scope": "pilot_all",
+   "git_commit": "12ac50a3f7972159cab26bff10ca428e4b035f0b"
+  },
+  {
+   "timestamp_utc": "2026-12-08T18:31:11.359770+00:00",
+   "experiment": "B",
+   "scope": "pilot",
+   "git_commit": "12ac50a3f7972159cab26bff10ca428e4b035f0b"
+  },
+  {
+   "timestamp_utc": "2026-12-08T18:35:10.684360+00:00",
+   "experiment": "B",
+   "scope": "pilot",
+   "git_commit": "12ac50a3f7972159cab26bff10ca428e4b035f0b"
+  },
+  {
+   "timestamp_utc": "2026-12-08T19:23:16.459671+00:00",
+   "experiment": "B",
+   "scope": "pilot",
+   "git_commit": "12ac50a3f7972159cab26bff10ca428e4b035f0b"
+  }
+ ]
+}

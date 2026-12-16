@@ -1,0 +1,52 @@
+[
+ {
+  "rho": 0.0,
+  "raw_fraction": 1.0,
+  "simulated": 0.9997368148537136
+ },
+ {
+  "rho": 0.1,
+  "raw_fraction": 0.99,
+  "simulated": 0.9897481936402442
+ },
+ {
+  "rho": 0.2,
+  "raw_fraction": 0.96,
+  "simulated": 0.9597366403427093
+ },
+ {
+  "rho": 0.3,
+  "raw_fraction": 0.91,
+  "simulated": 0.9097104917653301
+ },
+ {
+  "rho": 0.4,
+  "raw_fraction": 0.84,
+  "simulated": 0.8396743293716797
+ },
+ {
+  "rho": 0.5,
+  "raw_fraction": 0.75,
+  "simulated": 0.7496104315727686
+ },
+ {
+  "rho": 0.6,
+  "raw_fraction": 0.64,
+  "simulated": 0.6395784065444873
+ },
+ {
+  "rho": 0.7,
+  "raw_fraction": 0.51,
+  "simulated": 0.509406170687507
+ },
+ {
+  "rho": 0.8,
+  "raw_fraction": 0.3599999999999999,
+  "simulated": 0.3591585978454457
+ },
+ {
+  "rho": 0.9,
+  "raw_fraction": 0.18999999999999995,
+  "simulated": 0.18849480104314636
+ }
+]
